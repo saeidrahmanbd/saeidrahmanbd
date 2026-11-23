@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Saeid Rahman</h1>
 
-<p align="center"><b>Marketing & Brand Professional · Digital Projects · Technology Enthusiast</b></p>
-<p align="center"><i>Turning everyday problems into practical digital solutions.</i></p>
+<p align="center"><b>Marketing Officer at Keya Cosmetics Ltd. · Digital Projects · Technology Enthusiast</b></p>
+<p align="center"><i>Combining marketing, communication and technology to build practical solutions.</i></p>
 
 <p align="center">
 <a href="https://github.com/saeidrahmanbd"><img src="https://img.shields.io/github/followers/saeidrahmanbd?label=Followers&style=for-the-badge&logo=github&color=0969da" alt="GitHub followers"></a>
@@ -12,12 +12,18 @@
 <p align="center">
 <a href="https://www.facebook.com/saeid.rahman.sr"><img src="https://img.shields.io/badge/Facebook-Saeid%20Rahman-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Saeid Rahman on Facebook"></a>
 <a href="mailto:saeidrahman.mkt@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Contact Saeid Rahman by email"></a>
-<img src="https://img.shields.io/badge/Based%20in-Bangladesh%20🇧🇩-006a4e?style=flat-square" alt="Based in Bangladesh">
+<img src="https://img.shields.io/badge/Based%20in-Gazipur%2C%20Bangladesh%20🇧🇩-006a4e?style=flat-square" alt="Based in Gazipur, Bangladesh">
 </p>
 
-<p align="center"><a href="#what-i-work-on">What I Work On</a> · <a href="#featured-projects">Featured Projects</a> · <a href="#interests">Interests</a></p>
+<p align="center"><a href="#about-me">About Me</a> · <a href="#what-i-work-on">What I Work On</a> · <a href="#featured-projects">Featured Projects</a> · <a href="#interests">Interests</a> · <a href="#connect">Connect</a></p>
 
 ---
+
+## About Me
+
+I'm a marketing professional based in Gazipur, Bangladesh, working at **Keya Cosmetics Ltd.** My professional interests include marketing communication, brand development, product content and digital campaigns. Outside my day-to-day work, I enjoy exploring technology and building practical digital projects.
+
+I value clear communication, organized information, reliable workflows and continuous improvement.
 
 ## What I Work On
 
@@ -37,7 +43,7 @@
 
 <p align="center"><a href="https://github.com/saeidrahmanbd/BDIX-IPTV"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/iptv-project-showcase.svg" alt="BDIX-IPTV project overview showing playlists, metadata, XMLTV EPG and logo maintenance" width="100%"></a></p>
 
-A curated multi-country IPTV playlist project featuring Bangladesh, India, Pakistan and eligible international channels. The repository focuses on organized M3U/M3U8 playlists, channel logos, metadata quality, XMLTV EPG mapping, stream diagnostics and backup management.
+A curated multi-country IPTV playlist project featuring Bangladesh, India, Pakistan and international channels. The repository focuses on organized M3U/M3U8 playlists, channel logos, metadata quality, XMLTV EPG mapping, stream diagnostics and backup management.
 
 - [Open the main M3U playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u)
 - [Open the International M3U playlist](https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/International-Playlist.m3u)
@@ -47,7 +53,7 @@ A curated multi-country IPTV playlist project featuring Bangladesh, India, Pakis
 
 <p align="center"><a href="https://github.com/saeidrahmanbd/Playlist-Studio"><img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist-Studio-5.1.JPG" alt="Playlist Studio 5.1 Windows application with playlist editor, XMLTV EPG centre, stream scanner and player" width="100%"></a></p>
 
-A portable Windows application for managing, editing, organizing, testing and playing M3U/M3U8 playlists. Features include an XMLTV EPG centre, stream scanner, built-in playback, channel metadata editing, duplicate detection, Xtream Codes and Stalker Portal / MAC support.
+A portable Windows application for managing, editing, organizing, testing and playing M3U/M3U8 playlists. Version 5.1 includes an XMLTV EPG centre, stream scanner, built-in playback, channel metadata editing, duplicate detection, and Xtream Codes and Stalker Portal / MAC support.
 
 - [Download Playlist Studio 5.1](https://github.com/saeidrahmanbd/Playlist-Studio/releases/download/v5.1/Playlist-Studio-5.1.exe)
 - [Read the product documentation](https://github.com/saeidrahmanbd/Playlist-Studio#documentation)
@@ -70,8 +76,10 @@ A portable Windows application for managing, editing, organizing, testing and pl
 
 ---
 
-## About
+## Connect
 
-Based in Bangladesh. I enjoy combining marketing, communication and technology to make useful ideas and digital projects easier to understand, use and improve.
+- **GitHub:** [@saeidrahmanbd](https://github.com/saeidrahmanbd)
+- **Facebook:** [Saeid Rahman](https://www.facebook.com/saeid.rahman.sr)
+- **Email:** [saeidrahman.mkt@gmail.com](mailto:saeidrahman.mkt@gmail.com)
 
 <p align="center"><i>Building, organizing, testing and improving — one project at a time.</i></p>
